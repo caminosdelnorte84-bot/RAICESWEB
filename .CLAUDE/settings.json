@@ -1,0 +1,20 @@
+{
+  "env": {
+    "ANTHROPIC_BASE_URL": "http://localhost:20128",
+    "ANTHROPIC_AUTH_TOKEN": "omniroute",
+    "ANTHROPIC_MODEL": "auto/best-free",
+    "ANTHROPIC_SMALL_FAST_MODEL": "auto/best-free",
+    "ANTHROPIC_DEFAULT_OPUS_MODEL": "auto/best-free",
+    "ANTHROPIC_DEFAULT_SONNET_MODEL": "auto/best-free",
+    "ANTHROPIC_DEFAULT_HAIKU_MODEL": "auto/best-free",
+    "CLAUDE_CODE_DISABLE_NONESSENTIAL_TRAFFIC": "1"
+  },
+  "permissions": {
+    "allow": [
+      "Bash(wsl bash -c \"ls -la /home/openclaw/rc-images-src\")",
+      "Bash(wsl bash -c \"/home/openclaw/node-v22.14.0-linux-x64/bin/npm install -g @runcomfy/cli\")",
+      "Bash(wsl bash -c \"cd /home/openclaw/rc-images-src && ./generate.py\")",
+      "Bash(wsl bash -c \"cd /home/openclaw/rc-images-src && python3 generate.py\")"
+    ]
+  }
+}
